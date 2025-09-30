@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EV Charge - Electric Vehicle Rentals</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/form.css">
+
+</head>
+
+<body>
+    <div class="container">
+        <div class="form-container">
+            <div class="form-toggle">
+                <button class="toggle-btn active" data-form="login">Login</button>
+                <button class="toggle-btn" data-form="signup">Sign Up</button>
+            </div>
+
+            <form class="form active" id="login-form" action="home.html">
+                <h2 class="form-title">Login to Your Account</h2>
+                <div class="input-group">
+                    <i class="fas fa-user input-icon"></i>
+                    <input type="text" placeholder="Username or Email" required>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-lock input-icon"></i>
+                    <input type="password" placeholder="Password" id="login-password" required>
+                    <i class="fas fa-eye password-toggle" id="login-toggle"></i>
+                </div>
+                <div class="remember-forgot">
+                    <label class="remember">
+                        <input type="checkbox" required> Remember me
+                    </label>
+                    <a href="#" class="forgot">Forgot Password?</a>
+                </div>
+                <button type="submit" class="submit-btn">Login</button>
+
+                <div class="social-login">
+                    <span class="social-text">Or login with</span>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/" class="facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="google"><i class="fab fa-google"></i></a>
+                        <a href="https://x.com/" class="twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+            </form>
+
+            <form class="form" id="signup-form" >
+                <h2 class="form-title">Create New Account</h2>
+                <div class="input-group">
+                    <i class="fas fa-user input-icon"></i>
+                    <input type="text" placeholder="Full Name" required>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-envelope input-icon"></i>
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-phone input-icon"></i>
+                    <input type="tel" placeholder="Phone Number" required>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-lock input-icon"></i>
+                    <input type="password" placeholder="Password" id="signup-password" required>
+                    <i class="fas fa-eye password-toggle" id="signup-toggle"></i>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-lock input-icon"></i>
+                    <input type="password" placeholder="Confirm Password" id="confirm-password" required>
+                    <i class="fas fa-eye password-toggle" id="confirm-toggle"></i>
+                </div>
+                <button type="submit" class="submit-btn">Sign Up</button>
+
+                <div class="social-login">
+                    <span class="social-text">Or sign up with</span>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/" class="facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="google"><i class="fab fa-google"></i></a>
+                        <a href="https://x.com/" class="twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+            </form>
+        </div>
+
+        <div class="banner">
+            <div class="ev-shape ev-shape-1"></div>
+            <div class="ev-shape ev-shape-2"></div>
+            <div class="banner-content">
+                <h2 class="banner-title">Drive the Future with EV Rider</h2>
+                <p class="banner-text">Experience premium electrical rent vehicles – from scooters to cars – with zero
+                    emissions. Join thousands of eco-conscious drivers who’ve made the switch to sustainable
+                    transportation.</p>
+
+                <img src="https://i0.wp.com/www.smartprix.com/bytes/wp-content/uploads/2023/09/Untitled-2023-09-18T132712.742.jpg?ssl=1&quality=80&w=f alt="
+                    class="banner-img">
+
+                <div class="features">
+                    <div class="feature"><i class="fas fa-bolt"></i> Fast Charging</div>
+                    <div class="feature"><i class="fas fa-leaf"></i> Zero Emissions</div>
+                    <div class="feature"><i class="fas fa-tachometer-alt"></i> High Performance</div>
+                </div>
+
+                <div class="stats">
+                    <div class="stat">
+                        <div class="stat-number">5,000+</div>
+                        <div class="stat-label">Happy Customers</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">120+</div>
+                        <div class="stat-label">Charging Stations</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">15M+</div>
+                        <div class="stat-label">Miles Driven</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/formuse.js"></script>
+</body>
+
+</html>
